@@ -1,0 +1,6 @@
+{
+  "name": "Vellum",
+  "description": "A fast, minimalist document editor with clean page and focus canvas modes, rich blocks, slash commands, smart image layouts, offline storage, and built-in Gemini writing tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
